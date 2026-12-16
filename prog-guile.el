@@ -1,3 +1,5 @@
+(use-package flycheck-guile)
+
 (use-package geiser-guile
   :config
   (add-to-list 'geiser-guile-load-path "~/src/guile/guile/module")
